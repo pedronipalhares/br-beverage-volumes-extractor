@@ -1,0 +1,24 @@
+{
+  "name": "Brazil · Beverage volumes",
+  "hosts": [
+    "apisidra.ibge.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_beverage_volumes",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_BEVERAGES_VOLUME_ANNUAL.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "BR_BEVERAGES_VOLUME_ANNUAL.csv"
+      ]
+    }
+  ]
+}
